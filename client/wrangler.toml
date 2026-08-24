@@ -1,0 +1,8 @@
+name = "nexplacement-portal"
+compatibility_date = "2026-08-23"
+
+[site]
+bucket = "./dist"
+
+[env.production]
+name = "nexplacement-portal"

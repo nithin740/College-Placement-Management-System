@@ -1,0 +1,23 @@
+{
+  "name": "college-placement-management-system",
+  "version": "1.0.0",
+  "description": "Production-quality College Placement Management System (MERN Stack)",
+  "scripts": {
+    "install:all": "npm install && npm run install:server && npm run install:client",
+    "install:server": "cd server && npm install",
+    "install:client": "cd client && npm install",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "seed": "cd server && npm run seed",
+    "test:api": "node server/test/api.test.js && node server/test/e2e.test.js",
+    "deploy:cf": "npm --prefix client run deploy:cf",
+    "build": "npm --prefix client run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": ["mern", "placement", "college", "recruitment", "react", "nodejs", "mongodb"],
+  "author": "Placement Cell",
+  "license": "MIT"
+}
